@@ -1,0 +1,1 @@
+This project is a mobile application that is an incidents list where you can add and remove incidents.
